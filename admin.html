@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AEIOU Admin Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<script src="adminCheck.js"></script>
+
+<div class="container">
+
+<div style="display:flex;justify-content:space-between;align-items:center;">
+
+<div>
+
+<h1>AEIOU Admin Dashboard</h1>
+
+<p class="subtitle">
+
+Search Student Submissions
+
+</p>
+
+</div>
+
+<button
+id="logoutBtn"
+onclick="logout()">
+
+Logout
+
+</button>
+
+</div>
+
+<hr>
+
+<div class="search-card">
+
+<label>
+
+Access Code
+
+</label>
+
+<div class="search-box">
+
+<input
+type="text"
+id="searchCode"
+maxlength="4"
+placeholder="Enter Access Code">
+
+<button
+id="loadBtn">
+
+Load
+
+</button>
+
+</div>
+
+</div>
+
+<br>
+
+<div class="stats">
+
+<div class="stat-card">
+
+<h2 id="totalSubmissions">
+
+0
+
+</h2>
+
+<p>
+
+Total Submissions
+
+</p>
+
+</div>
+
+</div>
+
+<br>
+
+<table id="submissionTable">
+
+<thead>
+
+<tr>
+
+<th>Name</th>
+
+<th>Registration Number</th>
+
+<th>Date</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+</tbody>
+
+</table>
+
+</div>
+
+<script>
+
+function logout(){
+
+sessionStorage.removeItem("adminLoggedIn");
+
+window.location.replace("adminLogin.html");
+
+}
+
+</script>
+
+<script type="module" src="firebase.js"></script>
+
+<script type="module" src="admin.js"></script>
+
+</body>
+
+</html>

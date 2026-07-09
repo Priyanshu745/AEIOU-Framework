@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AEIOU Submission</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="login-body">
+
+<div class="login-container">
+
+    <div class="login-card">
+
+        <h1>AEIOU Framework</h1>
+
+        <p class="subtitle">
+            Enter your 4-digit Access Code
+        </p>
+
+        <form id="loginForm">
+
+            <input
+                type="password"
+                id="accessCode"
+                maxlength="4"
+                minlength="4"
+                pattern="[0-9]{4}"
+                placeholder="Enter 4-digit Code"
+                required
+            >
+
+            <button type="submit">
+                Continue
+            </button>
+
+        </form>
+
+        <p id="error" class="error"></p>
+
+    </div>
+
+</div>
+
+<script src="login.js"></script>
+
+</body>
+
+</html>

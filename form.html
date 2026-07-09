@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AEIOU Framework Activity</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>AEIOU Framework Activity</h1>
+
+    <p class="subtitle">
+        Submit Your Observation Sheet
+    </p>
+
+    <hr>
+
+    <form id="aeiouForm">
+
+        <!-- Hidden Access Code -->
+        <input type="hidden" id="accessCode">
+
+        <!-- Name -->
+
+        <div class="form-group">
+
+            <label>
+                Name <span>*</span>
+            </label>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+                required>
+
+        </div>
+
+        <!-- Registration -->
+
+        <div class="form-group">
+
+            <label>
+                Registration Number <span>*</span>
+            </label>
+
+            <input
+                type="text"
+                id="regNo"
+                placeholder="Enter Registration Number"
+                required>
+
+        </div>
+
+        <!-- Observation Sheet -->
+
+        <div class="form-group">
+
+            <label>
+                Observation Sheet
+            </label>
+
+            <table>
+
+                <thead>
+
+                <tr>
+
+                    <th width="60">#</th>
+
+                    <th width="250">AEIOU Element</th>
+
+                    <th>Observation</th>
+
+                </tr>
+
+                </thead>
+
+                <tbody>
+
+                <tr>
+
+                    <td>1</td>
+
+                    <td class="element-name">
+                        Activities
+                    </td>
+
+                    <td>
+
+                        <textarea
+                            id="activities"
+                            required
+                            placeholder="Enter your observation"></textarea>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>2</td>
+
+                    <td class="element-name">
+                        Environment
+                    </td>
+
+                    <td>
+
+                        <textarea
+                            id="environment"
+                            required
+                            placeholder="Enter your observation"></textarea>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>3</td>
+
+                    <td class="element-name">
+                        Interaction
+                    </td>
+
+                    <td>
+
+                        <textarea
+                            id="interaction"
+                            required
+                            placeholder="Enter your observation"></textarea>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>4</td>
+
+                    <td class="element-name">
+                        Objects
+                    </td>
+
+                    <td>
+
+                        <textarea
+                            id="objects"
+                            required
+                            placeholder="Enter your observation"></textarea>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>5</td>
+
+                    <td class="element-name">
+                        Users
+                    </td>
+
+                    <td>
+
+                        <textarea
+                            id="users"
+                            required
+                            placeholder="Enter your observation"></textarea>
+
+                    </td>
+
+                </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <button type="submit">
+
+            Submit
+
+        </button>
+
+    </form>
+
+</div>
+<script src="formCheck.js"></script>
+<script type="module" src="firebase.js"></script>
+<script type="module" src="script.js"></script>
+
+</body>
+
+</html>

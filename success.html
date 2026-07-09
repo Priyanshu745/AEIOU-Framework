@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Submission Successful</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<style>
+
+.success-page{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:linear-gradient(135deg,#22c55e,#16a34a);
+
+}
+
+.success-card{
+
+background:white;
+
+padding:50px;
+
+border-radius:15px;
+
+text-align:center;
+
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+
+width:500px;
+
+}
+
+.success-card h1{
+
+font-size:42px;
+
+color:#16a34a;
+
+margin-bottom:15px;
+
+}
+
+.success-card p{
+
+font-size:20px;
+
+color:#555;
+
+line-height:1.6;
+
+}
+
+.check{
+
+font-size:90px;
+
+margin-bottom:20px;
+
+animation:bounce 1s infinite alternate;
+
+}
+
+@keyframes bounce{
+
+from{
+
+transform:translateY(0px);
+
+}
+
+to{
+
+transform:translateY(-12px);
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body class="success-page">
+
+<div class="success-card">
+
+<div class="check">
+
+✅
+
+</div>
+
+<h1>
+
+Submission Successful
+
+</h1>
+
+<p>
+
+Thank you for submitting your AEIOU Observation Sheet.
+
+</p>
+
+<p>
+
+You may now close this window.
+
+</p>
+
+</div>
+
+<script>
+
+function fire(){
+
+confetti({
+
+particleCount:250,
+
+spread:180,
+
+origin:{y:0.6}
+
+});
+
+}
+
+fire();
+
+setTimeout(fire,700);
+
+setTimeout(fire,1400);
+
+</script>
+
+</body>
+
+</html>
