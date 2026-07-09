@@ -375,3 +375,43 @@ textarea[readonly]{
         margin:0;
     }
 }
+
+/* ===================================
+   Better AEIOU Table for Mobile
+=================================== */
+
+@media (max-width:768px){
+
+    table{
+        table-layout: fixed;
+        width:100%;
+    }
+
+    /* Serial Number */
+    td:first-child,
+    th:first-child{
+        width:40px;
+    }
+
+    /* AEIOU Element Column */
+    .element-name,
+    td:nth-child(2),
+    th:nth-child(2){
+        width:90px;
+        font-size:14px;
+        word-break:break-word;
+    }
+
+    /* Observation Column */
+    td:nth-child(3),
+    th:nth-child(3){
+        width:auto;
+    }
+
+    textarea{
+        width:100%;
+        min-height:120px;
+        font-size:15px;
+    }
+
+}
